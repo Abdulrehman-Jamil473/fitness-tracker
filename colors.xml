@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Professional Theme Colors -->
+    <color name="primaryColor">#1E88E5</color>
+    <color name="primaryLightColor">#BBDEFB</color>
+    <color name="primaryDarkColor">#0D47A1</color>
+    <color name="secondaryColor">#43A047</color>
+    <color name="secondaryLightColor">#C8E6C9</color>
+    <color name="secondaryDarkColor">#1B5E20</color>
+    <color name="primaryTextColor">#212121</color>
+    <color name="secondaryTextColor">#757575</color>
+    <color name="dividerColor">#BDBDBD</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="backgroundColor">#F5F7FA</color>
+    
+    <!-- Footer Colors (Prominent Blue) -->
+    <color name="footerColor">#FFFFFF</color> <!-- White Text -->
+    <color name="footerBackgroundColor">#1565C0</color> <!-- Strong Blue Background -->
+</resources>
